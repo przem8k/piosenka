@@ -3,6 +3,7 @@ title: 'Wróżba'
 author: 'spooky'
 pub_date: '2011-11-04 06:06:52.219158+00:00'
 youtube_id: 'IHioWbchm5g'
+capo_fret: 4
 text_authors:
  - 'jacek-kaczmarski'
 composers:
