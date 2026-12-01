@@ -92,8 +92,8 @@ Zbocza gór w Karpatach
 @zwrotka
 Na drogach są tanki
 Pakty na papierze
-A ja zza firanki patrzę
-I wciąż wierzę
+A ja zza firanki
+Patrzę i wciąż wierzę
 
 @zwrotka2
 >Że do domu wróci córka
