@@ -23,7 +23,7 @@ Tym, co jeszcze się chwieją na istnienia kładce. [d a F E asus4 a]
 
 @zw
 Nie ma przecież takiego, co całkiem umiera:
-Każdy spuszcza potomnym, co zgon zbędnym czyni;
+Każdy spuszcza potomnym, co skon zbędnym czyni;
 Ten bogactwa niezmierne zdobył lub nazbierał,
 Ów długi pozaciągał, grzeszył i nawinił.
 
