@@ -427,6 +427,27 @@ a:hover, a:focus {
   margin: 5px;
 }
 
+/* change elements order on front page for single-column mobile devices */
+@media (max-width: 767.98px) {
+  .pzt-frontpage {
+    flex-direction: column;
+    --bs-gutter-x: 0;
+  }
+
+  .pzt-frontpage-group {
+    display: contents;
+  }
+
+  .pzt-fp-post     { order: 1; }
+  .pzt-fp-events   { order: 2; }
+  .pzt-fp-songs    { order: 3; }
+  .pzt-fp-notes    { order: 4; }
+  .pzt-fp-note     { order: 5; }
+  .pzt-fp-comments { order: 6; }
+  .pzt-fp-article  { order: 7; }
+  .pzt-fp-social   { order: 8; }
+}
+
 /* blog */
 
 .pzt-postlist-date {
