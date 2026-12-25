@@ -24,7 +24,7 @@ Mijając wioski i miasta kruche jak stary miedzioryt. [g B7 A g A7 d]
 Tu konny z dłonią u czoła, tam chłop pochylony nad radłem, [F B F C F]
 Tu gruda ostrzem ruszona, tam wzgórza w ruchu perspektyw; [B g B7 A7 B7 A (A7)]
 Nad szorstką skórą pustkowi wiją się wstęgi jedwabne [d g A d g A d g A d]
-Z nazwami mitycznych krain, które wędrowca urzekły. [g B7 A B7 A7 d]
+Z nazwami mitycznych krain, które wędrowca urzekły. [g B7 A g A7 d]
 
 #drog
 >Dróg, by tam trafić – nic nie ułatwia [A d]
@@ -34,7 +34,7 @@ Z nazwami mitycznych krain, które wędrowca urzekły. [g B7 A B7 A7 d]
 
 > [A d]
 > [E7 A C7]
->Ale istnieje przecież Sarmatia, [F g A g]
+>Ale istnieje przecież Sarmatia, [F g A]
 >Istnieje gdzieś Terra Felix. [d B7 A7 d]
 
 @zw1
@@ -57,7 +57,7 @@ I nimfę w leśnym jeziorze strzeże przed okiem intruza.
 
 > [A d]
 > [E7 A C7]
->Ale istnieje przecież Sarmatia, [F g A g]
+>Ale istnieje przecież Sarmatia, [F g A]
 >Istnieje gdzieś Terra Felix. [d B7 A7 d]
 
 @zw1
