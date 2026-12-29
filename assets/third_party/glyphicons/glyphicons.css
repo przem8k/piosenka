@@ -28,8 +28,10 @@
 .glyphicon-music:before         { content: "\e002"; }
 .glyphicon-remove:before        { content: "\e014"; }
 .glyphicon-home:before          { content: "\e021"; }
+.glyphicon-time:before          { content: "\e023"; }
 .glyphicon-book:before          { content: "\e043"; }
 .glyphicon-camera:before        { content: "\e046"; }
+.glyphicon-map-marker:before    { content: "\e062"; }
 .glyphicon-font:before          { content: "\e047"; }
 .glyphicon-play:before          { content: "\e072"; }
 .glyphicon-pause:before         { content: "\e073"; }

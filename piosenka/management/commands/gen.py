@@ -21,6 +21,7 @@ ARTICLE_DIR = "artykuly"
 BLOG_DIR = "blog"
 SONGS_DIR = "opracowanie"
 ARTISTS_DIR = "spiewnik"
+EVENT_DIR = "wydarzenia"
 
 CONTENT_DIR = "pages"
 OUT_DIR = "out"
@@ -195,6 +196,16 @@ def generate_404_page():
     }
     out_file_path = os.path.join(OUT_DIR_PATH, "404.html")
     write_page(context, "404.html", out_file_path)
+
+
+def generate_event_page(calendar_api_key):
+    context = {
+        "user_data": {"is_logged_in": False},
+        "calendar_api_key": calendar_api_key,
+    }
+    out_dir = os.path.join(OUT_DIR_PATH, EVENT_DIR)
+    os.makedirs(out_dir, exist_ok=True)
+    write_page(context, "events/event.html", os.path.join(out_dir, "index.html"))
 
 
 def generate_pages():
@@ -543,9 +554,11 @@ class Command(BaseCommand):
         private_gen_vars_path = os.path.join(ROOT_PATH, "private_gen_vars.yaml")
         with open(private_gen_vars_path, "r") as file:
             private_gen_vars = yaml.safe_load(file)
-        frontpage_context["calendar_api_key"] = private_gen_vars["calendar_api_key"]
+        calendar_api_key = private_gen_vars["calendar_api_key"]
+        frontpage_context["calendar_api_key"] = calendar_api_key
         out_file_path = os.path.join(OUT_DIR_PATH, "index.html")
         write_page(frontpage_context, "frontpage/index.html", out_file_path)
+        generate_event_page(calendar_api_key)
 
         generate_artist_index(artists_by_slug)
         generate_song_index(all_songs)
