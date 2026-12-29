@@ -128,7 +128,6 @@ async function fetchEventList() {
     } catch (error) {
         console.error("Error fetching events:", error);
         container.innerHTML = "<p>Wystąpił błąd.</p>";
-        sidebar.hidden = true;
     }
 }
 
