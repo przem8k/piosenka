@@ -94,6 +94,11 @@ function renderUpcoming(events) {
         <ul class="list-unstyled">${items.map(event => eventItem(event, true)).join("")}</ul>`).join("");
 }
 
+// A separate function, because the minifier strips spaces inside nested ones.
+function archiveRow(event) {
+    return `<tr><td class="pzt-postlist-date"><small>${formatDate(parseEventTime(event.start))}</small></td><td><b>${escapeHtml(event.location || "")}</b> ${eventLink(event)}</td></tr>`;
+}
+
 function renderArchive(events) {
     const years = groupBy(events, event => {
         const start = parseEventTime(event.start);
@@ -103,7 +108,7 @@ function renderArchive(events) {
         <details class="mt-2">
           <summary><b>${year}</b> (${items.length} ${EVENT_FORMS[PLURAL_RULES.select(items.length)]})</summary>
           <table class="vtop cleantable">
-            ${items.map(event => `<tr><td class="pzt-postlist-date"><small>${formatDate(parseEventTime(event.start))}</small></td><td><b>${escapeHtml(event.location || "")}</b> ${eventLink(event)}</td></tr>`).join("")}
+            ${items.map(archiveRow).join("")}
           </table>
         </details>`).join("");
 }
