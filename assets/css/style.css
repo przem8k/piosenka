@@ -427,6 +427,19 @@ a:hover, a:focus {
   margin: 5px;
 }
 
+/* keep the frame slightly wider than the card, otherwise Facebook drops the rounded corners */
+.pzt-social-button iframe {
+  width: calc(100% + 10px) !important;
+}
+
+.section .pzt-social-button {
+  display: block;
+}
+
+.pzt-social-button span {
+  max-width: 100%;
+}
+
 /* change elements order on front page for single-column mobile devices */
 @media (max-width: 767.98px) {
   .pzt-frontpage {
